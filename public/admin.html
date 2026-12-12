@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reborn Steam — Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">REBORN <span>STEAM</span></a>
+    <a href="index.html">Вернуться на сайт</a>
+  </header>
+
+  <main class="section">
+    <p class="eyebrow">REBORN STEAM NETWORK</p>
+    <h1>Панель администратора</h1>
+    <p class="muted">Управление игровым каталогом</p>
+
+    <form id="game-form" class="game-card">
+      <label for="admin-key">Ключ администратора</label>
+      <input id="admin-key" type="password" required
+        placeholder="Введи свой секретный ключ">
+
+      <label for="game-name">Название игры</label>
+      <input id="game-name" required placeholder="Например, NoomiReborn">
+
+      <label for="game-description">Описание</label>
+      <textarea id="game-description"
+        placeholder="Описание игры"></textarea>
+
+      <label for="game-category">Категория</label>
+      <select id="game-category">
+        <option>Reborn Originals</option>
+        <option>Games</option>
+        <option>Indie</option>
+        <option>Action</option>
+        <option>Adventure</option>
+      </select>
+
+      <label for="game-image">URL изображения</label>
+      <input id="game-image" type="url" placeholder="https://...">
+
+      <label for="game-download">URL загрузки</label>
+      <input id="game-download" type="url" placeholder="https://...">
+
+      <button class="button" type="submit">Добавить игру</button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
